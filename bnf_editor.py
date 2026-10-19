@@ -294,8 +294,6 @@ class BnfEditor:
 
         dialog.bind("<Control-s>", lambda e: do_save())
 
-        tag_entry.focus_set()
-
     def _load_tag_history(self):
         if not os.path.exists(self.history_path):
             return []
